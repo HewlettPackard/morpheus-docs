@@ -1,0 +1,18 @@
+.. _Release Notes 9.2.0:
+
+****************************************
+v9.2.0 Release Notes
+****************************************
+
+.. release-notes-920-body
+
+.. warning:: This is a **pre-release** version. Features and fixes listed here are subject to change before the final release.
+
+..
+   Add the compatibility, minimum upgrade, and Release Dates lines from 9_1_0.rst once the
+   9.2 values for |releasedate|, |pluginVer|, |workerVer| and the upgrade minimums are set in conf.py.
+
+New Features
+============
+
+:HVM & VM Essentials: - Disk encryption: encrypt individual VM disks at rest with LUKS on the |hvm| host, using a cluster-scoped Internal Key Provider with passphrase-protected export, key rotation, and key record escrow. Supported on Directory, NFS, and GFS2 datastores. See :doc:`/infrastructure/clusters/hvm/disk_encryption/index`

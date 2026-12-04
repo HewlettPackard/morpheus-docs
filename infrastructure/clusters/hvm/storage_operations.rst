@@ -570,6 +570,8 @@ The primary storage plugin for HVM clusters is the **HPE Alletra Block Storage**
 - Supports snapshots, clones, and synchronous replication (remote copy groups)
 - Generates storage-specific support bundle diagnostics
 
+.. _hvm-lun-per-vdisk-limits:
+
 LUN-Per-vDisk Mode
 ^^^^^^^^^^^^^^^^^^^
 

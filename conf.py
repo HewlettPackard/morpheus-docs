@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.abspath('_ext'))
 master_doc = 'index'
 
 latex_documents = [
-    (master_doc, 'morpheus_9.1.0-1.tex', u'Morpheus Documentation',
+    (master_doc, 'morpheus_9.2.0-1.tex', u'Morpheus Documentation',
      u'Morpheus', 'manual'),
 ]
 
@@ -16,12 +16,12 @@ rst_prolog = """
 .. |releasedate| replace:: October 15, 2026
 .. |releasetype| replace:: Feature
 .. |morphAnnualVer| replace:: v9
-.. |morphbranch| replace:: v9.1
-.. |morphver| replace:: v9.1.0
+.. |morphbranch| replace:: v9.2
+.. |morphver| replace:: v9.2.0
 .. |minUpgradeVer| replace:: v8.0.13
 .. |minRollingUpgradeVer| replace:: v9.0.0
 .. |nonRollingUpgradeVer| replace:: v8.0.13
-.. |previousMorphVer| replace:: v9.0.0
+.. |previousMorphVer| replace:: v9.1.0
 .. |pluginVer| replace:: 1.5.0
 .. |workerVer| replace:: 9.1.0
 .. |rmqbranch| replace:: v3.5-3.13
@@ -299,7 +299,8 @@ html_title = u'Morpheus Documentation'
 # `path`/`code` are the URL segments each build is deployed under.
 html_context = {
     "doc_versions": [
-        {"path": "9.1", "title": "9.1 (latest)"},
+        {"path": "9.2", "title": "9.2 (latest)"},
+        {"path": "9.1", "title": "9.1"},
         {"path": "9.0", "title": "9.0"},
         {"path": "8.0", "title": "8.0"},
     ],

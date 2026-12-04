@@ -23,6 +23,7 @@ HVM clusters provide KVM-based virtualization, centralized lifecycle management,
    guest_os_notes
    snapshots
    storage_operations
+   disk_encryption/index
    upgrading
    monitoring
    alarms
@@ -78,6 +79,7 @@ Unless a section contains a layout notice, it applies to layouts 1.3 and 2.0. Le
 - For NVIDIA SR-IOV vGPU profiles, Host preparation, Service Plans, and guest licensing, see :doc:`nvidia_vgpu`.
 - For datastore creation, Datastore Groups, file browsing, maintenance, and capacity operations, see :doc:`storage_operations`.
 - For VM snapshots and creating linked clone Virtual Images, see :doc:`snapshots`.
+- For LUKS disk encryption (9.2 and later), key providers, and key record backups, see :doc:`disk_encryption/index`.
 - For moving VMs between hosts or HVM clusters (Actions > Move), see :doc:`vm_migration`.
 - For layout and HVM OS upgrades, start at :doc:`/getting_started/maintenance/upgrades/hvm_clusters`, then use :doc:`upgrading` for detailed cluster procedures.
 - For two-Host GFS2 clusters that use a Distributed Worker witness and no Site Groups, see :doc:`two_node_clusters`.

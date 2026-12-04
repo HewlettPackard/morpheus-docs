@@ -89,7 +89,7 @@ Each region, data center, or major campus operates its own |morpheus| Manager ap
 - Deploy additional regional Managers when geographic latency, compliance boundaries, or blast-radius requirements demand independent control planes
 - Each Manager maintains its own database, elasticsearch, and RabbitMQ (or HA equivalents)
 
-For appliance installation and HA configuration, see :doc:`/getting_started/ha/ha`.
+For appliance installation and HA configuration, see :doc:`/getting_started/installation/distributed/overview`.
 
 Tier 1: Morpheus Central (Federated Management)
 -------------------------------------------------

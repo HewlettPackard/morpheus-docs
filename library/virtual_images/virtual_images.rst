@@ -350,6 +350,8 @@ Existing file-based snapshots do not need to be deleted before import. When a di
 
 After the import finishes, verify that the resulting Virtual Image contains ``metadata.json`` and every disk file referenced by the manifest. A Virtual Image record or metadata file without the referenced disk files is incomplete, even if its status is Active. Leave the source VM and snapshots unchanged and contact Support with the HVM version, storage backend, snapshot list, and import process output. Deleting an existing snapshot is not a required import step and should not be used as an import workaround.
 
+.. NOTE:: In 9.2 and later, :guilabel:`Import as Image` is not available for HVM VMs that have encrypted disks. See :doc:`/infrastructure/clusters/hvm/disk_encryption/vm_operations`.
+
 VMware - VM Templates Copies
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 

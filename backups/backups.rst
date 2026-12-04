@@ -78,6 +78,8 @@ SYNTHETIC FULL (Currently only available for KVM VM Snapshot-type backups, such 
 SYNTHETIC FULL SCHEDULE
   Select the schedule for the backup job on which synthetic full backups should be taken
 
+.. WARNING:: **HVM VMs with encrypted disks (9.2 and later):** The backup must be copied to a backup target. Backup artifacts stay encrypted and include each disk's wrapped key record. Restoring requires the original key provider and key version to still exist in |morpheus|. Neither can be deleted while backups that use them are retained. Use a backup target that is off the |morpheus| appliance. See :doc:`/infrastructure/clusters/hvm/disk_encryption/vm_operations`.
+
 Backup Types displayed will be filtered by available options per selected Instance Layout. Many backup job types are supported including (but not limited to):
 
 * File Backup
